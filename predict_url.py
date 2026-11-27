@@ -3,8 +3,8 @@ logging.disable(logging.WARNING)
 os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
 
 SEED = 42
-import tensorflow as tf
-tf.random.set_seed(SEED)
+# import tensorflow as tf
+# tf.random.set_seed(SEED)
 
 import numpy as np
 np.random.seed(SEED)
@@ -89,8 +89,8 @@ def predict_url(url):
 
 
 if __name__ == "__main__":
-    # device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    device = torch.device("cpu")
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    # device = torch.device("cpu")
     model = Cust_FineTune_BertClass(pretrained_path=None, num_labels=2)
     model.load_state_dict(torch.load('/home/g21r1638/test/model test/best_model.pt', weights_only=True))
     model.to(device)
