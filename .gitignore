@@ -1,0 +1,6 @@
+datasets/
+finetune/
+pretraining/
+scores/
+__pycache__/
+problems.txt
